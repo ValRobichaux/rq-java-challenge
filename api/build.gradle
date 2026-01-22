@@ -1,0 +1,17 @@
+plugins {
+    id 'project-conventions'
+}
+
+dependencies {
+    implementation project(':server')
+    implementation 'org.springframework.boot:spring-boot-starter-validation'
+    implementation 'org.springframework.boot:spring-boot-starter-cache'
+    implementation 'org.springframework.retry:spring-retry'
+    implementation 'org.springframework:spring-aspects'
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+
+}
+
+springBoot {
+    mainClass = 'com.reliaquest.api.ApiApplication'
+}
