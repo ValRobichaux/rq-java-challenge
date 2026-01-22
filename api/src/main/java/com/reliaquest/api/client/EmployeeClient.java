@@ -103,7 +103,6 @@ public class EmployeeClient {
             retryFor = {RestClientException.class},
             maxAttempts = 5,
             backoff = @Backoff(delay = 2000, multiplier = 2))
-
     public boolean deleteEmployee(String name) {
         String url = employeeApiUrl + "/api/v1/employee";
 
